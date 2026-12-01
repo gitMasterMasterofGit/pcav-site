@@ -2,16 +2,16 @@
 [Here's a cooler project I worked on!](https://github.com/gitMasterMasterofGit/Mitsuke-san)
 <br><br>
 ```diff
-+ _________         .    .
--(..       \_    ,  |\  /|
-+ \       O  \  /|  \ \/ /
--  \______    \/ |   \  / 
-+     vvvv\    \ |   /  | 
--     \^^^^  ==   \_/   | 
-+      `\_   ===    \.  | 
--      / /\_   \ /      | 
-+      |/   \_  \|      / 
--             \________/  
++                                                                                                             _________         .    .
+-                                                                                                            (..       \_    ,  |\  /|
++                                                                                                             \       O  \  /|  \ \/ /
+-                                                                                                              \______    \/ |   \  / 
++                                                                                                                 vvvv\    \ |   /  | 
+-                                                                                                                 \^^^^  ==   \_/   | 
++                                                                                                                  `\_   ===    \.  | 
+-                                                                                                                  / /\_   \ /      | 
++                                                                                                                  |/   \_  \|      / 
+-                                                                                                                         \________/  
 ```
 <br><br>
 ![See you next time!!](./thank_visit.png)
