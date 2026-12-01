@@ -1,5 +1,5 @@
 ***Hello and welcome to my website!***<br>
-[Here's a cooler project I worked on! ~Careful though, it's not done! ;)~](https://github.com/gitMasterMasterofGit/Mitsuke-san)
+[Here's a cooler project I worked on! ~~Careful though, it's not done! ;)~~](https://github.com/gitMasterMasterofGit/Mitsuke-san)
 <br><br>
 ```diff
 +                                                                                                                                                                     _________         .    .
